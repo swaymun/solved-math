@@ -31,7 +31,13 @@ Each of these four steps was also proved by other contributors, who opened their
 
 Left to Solve also records the shortest proof of each problem. By the site's own length measure, the proofs of results 1 and 3 here are much shorter than the pending ones, and will be submitted under that rule once the first proofs are on the main branch.
 
+## Partial results on open problems
+
+- [Bateman–Horn conjecture](results/bateman-horn-reduction/). A Lean-checked reduction: the whole conjecture for a single linear polynomial, and the convergence of its constant for every admissible set, are proved from two classical theorems (the prime number theorem in progressions and a theorem of Landau), and the open part is isolated. Submitted to Left to Solve as [pull request 12462](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12462); [problem page](https://lefttosolve.com/p/BatemanHornConjecture.bateman_horn_conjecture). The conjecture itself stays open.
+
 ## Investigations
+
+- [How the 2026 proof of the Riemann hypothesis works, and why its method does not reach Bateman–Horn](docs/bateman-horn-rh-method/). Working notes from a reading of the Lean source, with the exact step at which each transfer attempt fails.
 
 - [Which open steps are exactly the Riemann hypothesis](docs/riemann-dependent-steps.md). Eight open steps on Left to Solve are literally the Riemann hypothesis or its generalization to Dirichlet L-functions, both proved in Lean in November 2026. They cannot be closed on the site today, because the proof is far larger than the site's checker accepts.
 - [Erdős Problem 41: density of infinite B₃ sequences](results/erdos-41-b3-density/). Open. Notes on why the method for even h fails for h = 3, and what a counterexample would need. Nothing there is Lean-checked.
