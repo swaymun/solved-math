@@ -38,6 +38,7 @@ Left to Solve also records the shortest proof of each problem. By the site's own
 ## Investigations
 
 - [How the 2026 proof of the Riemann hypothesis works, and why its method does not reach Bateman–Horn](docs/bateman-horn-rh-method/). Working notes from a reading of the Lean source, with the exact step at which each transfer attempt fails.
+- [A direct attempt on twin primes and n² + 1 with the Riemann hypothesis as a theorem](docs/bateman-horn-direct-attempt/). Eight approaches, each carried to the exact inequality that is missing. The closest reduces the twin prime asymptotic to two named estimates; the smallest instance of the hard one is that the Möbius function does not correlate with shifted primes.
 
 - [Which open steps are exactly the Riemann hypothesis](docs/riemann-dependent-steps.md). Eight open steps on Left to Solve are literally the Riemann hypothesis or its generalization to Dirichlet L-functions, both proved in Lean in November 2026. They cannot be closed on the site today, because the proof is far larger than the site's checker accepts.
 - [Erdős Problem 41: density of infinite B₃ sequences](results/erdos-41-b3-density/). Open. Notes on why the method for even h fails for h = 3, and what a counterexample would need. Nothing there is Lean-checked.
