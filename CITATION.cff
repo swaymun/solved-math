@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use these proofs, please cite this repository."
+title: "Solved math: Lean-verified results in number theory"
+type: software
+authors:
+  - family-names: Shahee
+    given-names: Saimun
+repository-code: "https://github.com/swaymun/solved-math"
+license: MIT
+date-released: 2026-11-27
+keywords:
+  - lean4
+  - mathlib
+  - number-theory
+  - formal-verification
