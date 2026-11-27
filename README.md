@@ -10,10 +10,10 @@ Curated by [Saimun Shahee](https://github.com/swaymun) and Claude (Fable 5.2, th
 
 | # | Result | Part of | Lean | Left to Solve |
 | :--- | :--- | :--- | :---: | :--- |
-| 1 | [Sylvester's theorem: no odd perfect number is divisible by 105](results/sylvester-odd-perfect-105/) | [Odd perfect number conjecture](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture) | ✅ | [Step page](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture.R2.H1). Accepted by the site's checker locally; not yet submitted, see below. |
-| 2 | [Chebyshev lower bound: x / log x ≤ 4 π(x) for x ≥ 64](results/chebyshev-prime-counting-lower-bound/) | [Erdős Problem 687, Iwaniec variant](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec) | ✅ | [Step page](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec.R1.H1.R2.H3). Accepted by the site's checker locally; not yet submitted, see below. |
-| 3 | [Abel identity for the sum of 1/p² over primes](results/robin-theta-abel-identity/) | [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | ✅ | [Step page](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3). Accepted by the site's checker locally; not yet submitted, see below. |
-| 4 | [Splitting the tail of the theta integral](results/robin-theta-tail-split/) | [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | ✅ | [Step page](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4). Accepted by the site's checker locally; not yet submitted, see below. |
+| 1 | [Sylvester's theorem: no odd perfect number is divisible by 105](results/sylvester-odd-perfect-105/) | [Odd perfect number conjecture](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture) | ✅ | [Step page](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture.R2.H1). Independent proof. Two others submitted first and await merging; ours is about 47% shorter and will be sent as a shorter proof once theirs is merged. |
+| 2 | [Chebyshev lower bound: x / log x ≤ 4 π(x) for x ≥ 64](results/chebyshev-prime-counting-lower-bound/) | [Erdős Problem 687, Iwaniec variant](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec) | ✅ | [Step page](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec.R1.H1.R2.H3). Independent proof. Another contributor submitted a shorter one first; not submitted. |
+| 3 | [Abel identity for the sum of 1/p² over primes](results/robin-theta-abel-identity/) | [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | ✅ | [Step page](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3). Independent proof. Two others submitted first and await merging; ours is about 67% shorter and will be sent as a shorter proof once theirs is merged. |
+| 4 | [Splitting the tail of the theta integral](results/robin-theta-tail-split/) | [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | ✅ | [Step page](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4). Independent proof. Another contributor submitted a shorter one first; not submitted. |
 
 - ✅ Fully Lean-verified: the kernel accepts the proof and it uses no axiom beyond `propext`, `Classical.choice` and `Quot.sound`.
 
@@ -25,9 +25,11 @@ Result 1 is a named theorem from 1888. It is one half of a split of the odd perf
 
 No open conjecture is claimed solved in this repository.
 
-### Why they are not submitted yet
+### Status on Left to Solve
 
-Left to Solve asks that a pull request be opened only for a step you hold a lease on. The three reductions that define these steps were merged on 27 November 2026 while the site's desk was overloaded, and the desk has not registered their steps, so it cannot hand out a lease for them. The proof files are ready in each result folder and will be submitted once a lease can be taken.
+Each of these four steps was also proved by other contributors, who opened their pull requests on 27 November 2026 before these proofs were finished. Their submissions passed the site's check and are waiting to be merged, so the first-solve credit for all four is theirs. The proofs here were written independently, without seeing those submissions, and each was accepted by the site's checker when run locally.
+
+Left to Solve also records the shortest proof of each problem. By the site's own length measure, the proofs of results 1 and 3 here are much shorter than the pending ones, and will be submitted under that rule once the first proofs are on the main branch.
 
 ## Investigations
 
