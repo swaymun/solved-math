@@ -10,10 +10,10 @@ Curated by [Saimun Shahee](https://github.com/swaymun) and Claude (Fable 5.2, th
 
 | # | Result | Part of | Lean | Left to Solve |
 | :--- | :--- | :--- | :---: | :--- |
-| 1 | [Sylvester's theorem: no odd perfect number is divisible by 105](results/sylvester-odd-perfect-105/) | Odd perfect number conjecture | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
-| 2 | [Chebyshev lower bound: x / log x ≤ 4 π(x) for x ≥ 64](results/chebyshev-prime-counting-lower-bound/) | Erdős Problem 687, Iwaniec variant | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
-| 3 | [Abel identity for the sum of 1/p² over primes](results/robin-theta-abel-identity/) | Robin's criterion for the Riemann hypothesis | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
-| 4 | [Splitting the tail of the theta integral](results/robin-theta-tail-split/) | Robin's criterion for the Riemann hypothesis | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
+| 1 | [Sylvester's theorem: no odd perfect number is divisible by 105](results/sylvester-odd-perfect-105/) | [Odd perfect number conjecture](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture) | ✅ | [Step page](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture.R2.H1). Accepted by the site's checker locally; not yet submitted, see below. |
+| 2 | [Chebyshev lower bound: x / log x ≤ 4 π(x) for x ≥ 64](results/chebyshev-prime-counting-lower-bound/) | [Erdős Problem 687, Iwaniec variant](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec) | ✅ | [Step page](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec.R1.H1.R2.H3). Accepted by the site's checker locally; not yet submitted, see below. |
+| 3 | [Abel identity for the sum of 1/p² over primes](results/robin-theta-abel-identity/) | [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | ✅ | [Step page](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3). Accepted by the site's checker locally; not yet submitted, see below. |
+| 4 | [Splitting the tail of the theta integral](results/robin-theta-tail-split/) | [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion) | ✅ | [Step page](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4). Accepted by the site's checker locally; not yet submitted, see below. |
 
 - ✅ Fully Lean-verified: the kernel accepts the proof and it uses no axiom beyond `propext`, `Classical.choice` and `Quot.sound`.
 

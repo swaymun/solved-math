@@ -12,19 +12,19 @@ Four are Mathlib's `RiemannHypothesis`:
 
 | Step | Problem it belongs to |
 | :--- | :--- |
-| `DensityHypothesis.density_hypothesis_zeta_zeros.R1.H1` | Density hypothesis for the zeros of zeta |
-| `Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H1` | Erdős 233, sum of squares of prime gaps, upper bound |
-| `Erdos462.erdos_462.R1.H1` | Erdős 462 |
-| `OeisA38098.conjecture1.R1.H1` | A conjecture on OEIS A38098 |
+| [`DensityHypothesis.density_hypothesis_zeta_zeros.R1.H1`](https://lefttosolve.com/p/DensityHypothesis.density_hypothesis_zeta_zeros.R1.H1) | Density hypothesis for the zeros of zeta |
+| [`Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H1`](https://lefttosolve.com/p/Erdos233.erdos_233.variants.upper_bound_unconditional.R1.H1) | Erdős 233, sum of squares of prime gaps, upper bound |
+| [`Erdos462.erdos_462.R1.H1`](https://lefttosolve.com/p/Erdos462.erdos_462.R1.H1) | Erdős 462 |
+| [`OeisA38098.conjecture1.R1.H1`](https://lefttosolve.com/p/OeisA38098.conjecture1.R1.H1) | A conjecture on OEIS A38098 |
 
 Four are the generalized hypothesis for Dirichlet L-functions:
 
 | Step | Problem it belongs to |
 | :--- | :--- |
-| `Idoneal.idoneal_numbers_completeness.R1.H1` | Completeness of Euler's list of 65 idoneal numbers |
-| `Erdos985.erdos_985.R1.H1` | Erdős 985 |
-| `Erdos985.erdos_985.R2.H2` | Erdős 985, second reduction |
-| `Erdos770.erdos_770.parts.iii.R2.H1` | Erdős 770, part iii |
+| [`Idoneal.idoneal_numbers_completeness.R1.H1`](https://lefttosolve.com/p/Idoneal.idoneal_numbers_completeness.R1.H1) | Completeness of Euler's list of 65 idoneal numbers |
+| [`Erdos985.erdos_985.R1.H1`](https://lefttosolve.com/p/Erdos985.erdos_985.R1.H1) | Erdős 985 |
+| [`Erdos985.erdos_985.R2.H2`](https://lefttosolve.com/p/Erdos985.erdos_985.R2.H2) | Erdős 985, second reduction |
+| [`Erdos770.erdos_770.parts.iii.R2.H1`](https://lefttosolve.com/p/Erdos770.erdos_770.parts.iii.R2.H1) | Erdős 770, part iii |
 
 The idoneal case is the closest to done. Its other three steps already have accepted proofs, so this one step is all that stands between the site and a formal proof that Euler's list is complete.
 

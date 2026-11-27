@@ -8,7 +8,7 @@ A set A of positive integers is a B₃ set if all sums of three elements of A ar
 
 $$\liminf_{N\to\infty}\frac{|A\cap[1,N]|}{N^{1/3}}=0 .$$
 
-The analogue is known for every even h: Erdős for h = 2, Nash for h = 4, Chen for all even h. Every odd h is open. The problem carries a $500 Erdős prize. Source: [erdosproblems.com/41](https://www.erdosproblems.com/41).
+The analogue is known for every even h: Erdős for h = 2, Nash for h = 4, Chen for all even h. Every odd h is open. The problem carries a $500 Erdős prize. Source: [erdosproblems.com/41](https://www.erdosproblems.com/41). On Left to Solve: [`Erdos41.erdos_41`](https://lefttosolve.com/p/Erdos41.erdos_41).
 
 ## State of the formal attack
 

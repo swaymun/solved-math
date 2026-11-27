@@ -23,7 +23,7 @@ theorem SolvedMath.Robin.theta_abel_identity : ∀ s b : ℝ, 1 < s → s ≤ b 
 
 Robin's theorem says the Riemann hypothesis holds exactly when σ(n) < e^γ · n · log log n for every n > 5040. One direction needs sharp estimates for sums over primes such as Σ 1/p². This identity turns that sum into an integral against θ, which the Riemann hypothesis then controls.
 
-On [Left to Solve](https://lefttosolve.com) it is step `RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3`.
+On [Left to Solve](https://lefttosolve.com) it is step [`RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3`](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H3), part of [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion).
 
 ## Proof
 

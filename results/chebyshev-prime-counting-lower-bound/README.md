@@ -17,7 +17,7 @@ The true constant is far better: the prime number theorem says π(x) is asymptot
 
 ## Where it is used
 
-On [Left to Solve](https://lefttosolve.com) it is step `Erdos687.erdos_687.variants.iwaniec.R1.H1.R2.H3`. That reduction derives a variant of Erdős Problem 687, on Jacobsthal's function, from Iwaniec's 1978 sieve theorem and two elementary inputs about primes. This bound is one of the two.
+On [Left to Solve](https://lefttosolve.com) it is step [`Erdos687.erdos_687.variants.iwaniec.R1.H1.R2.H3`](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec.R1.H1.R2.H3), part of [Erdős Problem 687](https://lefttosolve.com/p/Erdos687.erdos_687.variants.iwaniec). That reduction derives a variant of Erdős Problem 687, on Jacobsthal's function, from Iwaniec's 1978 sieve theorem and two elementary inputs about primes. This bound is one of the two.
 
 ## Proof
 

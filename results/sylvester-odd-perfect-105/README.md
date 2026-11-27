@@ -15,7 +15,7 @@ Source: J. J. Sylvester, *Sur l'impossibilité de l'existence d'un nombre parfai
 
 ## Where it is used
 
-On [Left to Solve](https://lefttosolve.com) it is step `PerfectNumbers.odd_perfect_number_conjecture.R2.H1`. That reduction splits the odd perfect number conjecture into this theorem and the case of numbers not divisible by 105. The second half is the open problem and stays open.
+On [Left to Solve](https://lefttosolve.com) it is step [`PerfectNumbers.odd_perfect_number_conjecture.R2.H1`](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture.R2.H1), part of [Odd perfect number conjecture](https://lefttosolve.com/p/PerfectNumbers.odd_perfect_number_conjecture). That reduction splits the odd perfect number conjecture into this theorem and the case of numbers not divisible by 105. The second half is the open problem and stays open.
 
 ## Proof
 

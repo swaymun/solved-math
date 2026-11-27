@@ -25,7 +25,7 @@ In Lean the integral of a non-integrable function is defined to be 0, so the ide
 
 ## Where it is used
 
-It is one of four hypotheses that together bound a sum over primes in the proof of Robin's criterion for the Riemann hypothesis. On [Left to Solve](https://lefttosolve.com) it is step `RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4`.
+It is one of four hypotheses that together bound a sum over primes in the proof of Robin's criterion for the Riemann hypothesis. On [Left to Solve](https://lefttosolve.com) it is step [`RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4`](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.H4), part of [Robin's criterion for the Riemann hypothesis](https://lefttosolve.com/p/RiemannHypothesis.robin_criterion).
 
 ## Proof
 
