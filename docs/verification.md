@@ -31,6 +31,7 @@ Create a file `lean/Axioms.lean`:
 ```lean
 import SolvedMath
 
+#print axioms SolvedMath.PerfectNumbers.not_dvd_105_of_odd_perfect
 #print axioms SolvedMath.Primes.div_log_le_four_mul_primeCounting
 #print axioms SolvedMath.Robin.theta_abel_identity
 #print axioms SolvedMath.Robin.theta_tail_split

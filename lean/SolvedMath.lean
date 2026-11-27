@@ -1,3 +1,4 @@
+import SolvedMath.PerfectNumbers.Sylvester105
 import SolvedMath.Primes.ChebyshevLowerBound
 import SolvedMath.Robin.ThetaAbelIdentity
 import SolvedMath.Robin.ThetaTailSplit

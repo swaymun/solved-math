@@ -10,23 +10,24 @@ Curated by [Saimun Shahee](https://github.com/swaymun) and Claude (Fable 5.2, th
 
 | # | Result | Part of | Lean | Left to Solve |
 | :--- | :--- | :--- | :---: | :--- |
-| 1 | [Abel identity for the sum of 1/p² over primes](results/robin-theta-abel-identity/) | Robin's criterion for the Riemann hypothesis | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
-| 2 | [Splitting the tail of the theta integral](results/robin-theta-tail-split/) | Robin's criterion for the Riemann hypothesis | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
-| 3 | [Chebyshev lower bound: x / log x ≤ 4 π(x) for x ≥ 64](results/chebyshev-prime-counting-lower-bound/) | Erdős Problem 687, Iwaniec variant | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
+| 1 | [Sylvester's theorem: no odd perfect number is divisible by 105](results/sylvester-odd-perfect-105/) | Odd perfect number conjecture | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
+| 2 | [Chebyshev lower bound: x / log x ≤ 4 π(x) for x ≥ 64](results/chebyshev-prime-counting-lower-bound/) | Erdős Problem 687, Iwaniec variant | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
+| 3 | [Abel identity for the sum of 1/p² over primes](results/robin-theta-abel-identity/) | Robin's criterion for the Riemann hypothesis | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
+| 4 | [Splitting the tail of the theta integral](results/robin-theta-tail-split/) | Robin's criterion for the Riemann hypothesis | ✅ | Accepted by the site's checker locally. Not yet submitted: see below. |
 
 - ✅ Fully Lean-verified: the kernel accepts the proof and it uses no axiom beyond `propext`, `Classical.choice` and `Quot.sound`.
 
 ### What these results are
 
-All three are lemmas, not new mathematics. Each is one hypothesis of a reduction on [Left to Solve](https://lefttosolve.com), a site that breaks known theorems and open problems into smaller steps to be proved in Lean.
+None of these is new mathematics. Each is one hypothesis of a reduction on [Left to Solve](https://lefttosolve.com), a site that breaks known theorems and open problems into smaller steps to be proved in Lean.
 
-Results 1 and 2 belong to Robin's theorem, which says the Riemann hypothesis holds exactly when σ(n) < e^γ · n · log log n for every n > 5040. One is Abel summation, the other is the convergence of an integral. Result 3 is an explicit form of Chebyshev's classical bound on the number of primes.
+Result 1 is a named theorem from 1888. It is one half of a split of the odd perfect number conjecture; the other half is the open problem. Result 2 is an explicit form of Chebyshev's classical bound on the number of primes. Results 3 and 4 belong to Robin's theorem, which says the Riemann hypothesis holds exactly when σ(n) < e^γ · n · log log n for every n > 5040: one is Abel summation, the other is the convergence of an integral.
 
 No open conjecture is claimed solved in this repository.
 
 ### Why they are not submitted yet
 
-Left to Solve asks that a pull request be opened only for a step you hold a lease on. The two reductions that define these steps were merged on 27 November 2026 while the site's desk was overloaded, and the desk has not registered their steps, so it cannot hand out a lease for them. The proof files are ready in each result folder and will be submitted once a lease can be taken.
+Left to Solve asks that a pull request be opened only for a step you hold a lease on. The three reductions that define these steps were merged on 27 November 2026 while the site's desk was overloaded, and the desk has not registered their steps, so it cannot hand out a lease for them. The proof files are ready in each result folder and will be submitted once a lease can be taken.
 
 ## Investigations
 
@@ -47,6 +48,6 @@ This needs [elan](https://github.com/leanprover/elan). The first run downloads M
 
 Proofs: Saimun Shahee, written with Claude (model `claude-fable-5-2`) in Claude Code.
 
-The statements of results 1 and 2 are hypotheses `H3` and `H4` of the reduction `RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1` in [open-math-agents](https://github.com/GuillaumeBAUD-coder/open-math-agents/blob/main/reductions/RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1.lean), written by Jonas Whidden. The statement of result 3 is hypothesis `H3` of the reduction `Erdos687.erdos_687.variants.iwaniec.R1.H1.R2` in the same repository. The underlying problem statements are from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures).
+The statements are hypotheses of reductions in [open-math-agents](https://github.com/GuillaumeBAUD-coder/open-math-agents/tree/main/reductions): `PerfectNumbers.odd_perfect_number_conjecture.R2` (result 1), `Erdos687.erdos_687.variants.iwaniec.R1.H1.R2` (result 2) and `RiemannHypothesis.robin_criterion.R1.H1.R1.H2.R1.H2.R1.H1.R1`, written by Jonas Whidden (results 3 and 4). The underlying problem statements are from [formal-conjectures](https://github.com/google-deepmind/formal-conjectures).
 
 Released under the [MIT licence](LICENSE).
