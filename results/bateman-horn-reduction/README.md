@@ -1,6 +1,6 @@
 # Bateman–Horn conjecture: what is known, proved from two classical theorems
 
-**Status:** partial result. The conjecture is open and stays open. This is a Lean-checked reduction, submitted to Left to Solve as [pull request 12462](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12462) and awaiting its verdict.
+**Status:** partial result. The conjecture is open and stays open. This is a Lean-checked reduction, submitted to Left to Solve as [pull request 12462](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/12462) and merged into main (commit 590b62c).
 
 Problem page: [`BatemanHornConjecture.bateman_horn_conjecture`](https://lefttosolve.com/p/BatemanHornConjecture.bateman_horn_conjecture).
 
